@@ -44,12 +44,17 @@ function extractFolderYM(folder) {
   return m ? `${m[1]}-${m[2]}` : null;
 }
 
-// 폴더 연도 보정 — PDF 원본에 연도가 잘못 인쇄된 케이스를 사용자 확인 기반으로 수정.
-// (동대문구의회 사이트 게시 시점 = 폴더 라벨, PDF 내부 일자 컬럼은 직전 연도 오타)
-const FOLDER_YEAR_OVERRIDE = {
-  '20260509_090705_2025-11_180873_업무추진비집행내역_11월_': 2025,
-  '20260509_073652_2025-12_180874_업무추진비집행내역_12월_': 2025,
-};
+// 폴더 연도 보정 — 현재 적용 케이스 없음 (2025-11/12 PDF가 신뢰할 수 없어 폴더 자체를 제외)
+const FOLDER_YEAR_OVERRIDE = {};
+
+// 2024-11/12 게시물(160313/160314)과 2025-11/12 게시물(180873/180874)은 .md 콘텐츠가
+// 완전히 동일하고 내부 일자도 모두 "2024-11-XX"·"2024-12-XX"로 인쇄되어 있습니다.
+// → 2024-11/12 게시물이 진본, 2025-11/12 게시물은 동대문구의회의 중복 업로드(잘못 게시).
+// 따라서 2025-11/12 폴더만 SKIP하고 2024-11/12는 정상 처리합니다.
+const SKIP_FOLDERS = new Set([
+  '20260509_090705_2025-11_180873_업무추진비집행내역_11월_',
+  '20260509_073652_2025-12_180874_업무추진비집행내역_12월_',
+]);
 
 function findMdFile(folderPath) {
   const entries = fs.readdirSync(folderPath);
@@ -195,7 +200,13 @@ function main() {
   console.log(`[parse] ${folders.length} folders`);
 
   let folderYmMismatch = 0;
+  let skipped = 0;
   for (const f of folders) {
+    if (SKIP_FOLDERS.has(f)) {
+      console.log(`[skip] duplicate-of-2025 folder: ${f}`);
+      skipped++;
+      continue;
+    }
     const fp = path.join(SRC_DIR, f);
     const { rows, review } = processOne(fp);
     allRows.push(...rows);
@@ -259,6 +270,7 @@ function main() {
   }
   const ymSorted = [...byYM.entries()].sort();
   console.log(`\n[summary] rows=${allRows.length} review=${allReview.length}`);
+  console.log(`[summary] processed folders=${folders.length - skipped} (skipped=${skipped})`);
   console.log(`[summary] folder/content YM mismatch folders=${folderYmMismatch}`);
   console.log(`[summary] year-month distribution:`);
   for (const [ym, e] of ymSorted) {

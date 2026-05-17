@@ -4,6 +4,13 @@
 
 import { cleanText } from './normalize.js';
 
+// 수동 alias 매핑: 자동 그룹핑(clusterKeys)이 보수적 규칙(minLen<4 제외)으로
+// 묶지 못하는 짧은 이름 변형을 명시적으로 통합한다.
+// key: normalizeVenue 결과(공백 제거 후), value: 통합 대상 canonical key
+const MANUAL_ALIASES = new Map([
+  ['청마루', '청마루한우'],
+]);
+
 // 정규화 키: 공백/특수문자/괄호/영문 흔들림 제거
 export function normalizeVenue(raw) {
   if (raw == null) return '';
@@ -12,6 +19,8 @@ export function normalizeVenue(raw) {
   s = s.replace(/\(([^)]*)\)/g, (_, inner) => `(${inner.replace(/\s+/g, '')})`);
   // 모든 공백 제거 (한국 상호명은 공백 흔들림이 잦음)
   const compact = s.replace(/\s+/g, '');
+  // 수동 alias 적용 (짧은 상호 등 자동 그룹핑이 놓치는 케이스)
+  if (MANUAL_ALIASES.has(compact)) return MANUAL_ALIASES.get(compact);
   // 흔한 접미/접두 변형은 보존하되, 비교 키만 따로 lower
   return compact;
 }

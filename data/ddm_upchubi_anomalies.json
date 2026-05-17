@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-05-10T06:14:08.034Z",
+  "generated_at": "2026-05-17T10:06:38.935Z",
   "thresholds": {
-    "per_person_p99": 40000,
-    "venue_total_p95": 2828599.9999999995,
+    "per_person_p99": 38162.49999999985,
+    "venue_total_p95": 2492399.9999999995,
     "venue_burst_p95": 6,
     "same_day_min": 3,
     "late_night_hour_min": 22
@@ -15,9 +15,9 @@
         "id": "2022-11-17-dbac20",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 / 경조사비 / 2022-11-05"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 / 경조사비 / 2022-11-05"
     },
     {
       "rule": "per_person_outlier",
@@ -26,9 +26,9 @@
         "id": "2022-12-3-7c71e4",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 직무대리 / 경조사비 / 2022-12-03"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 직무대리 / 경조사비 / 2022-12-03"
     },
     {
       "rule": "per_person_outlier",
@@ -37,9 +37,9 @@
         "id": "2022-12-42-46e1cf",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 직무대리 / 경조사비 / 2022-12-24"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 직무대리 / 경조사비 / 2022-12-24"
     },
     {
       "rule": "per_person_outlier",
@@ -48,9 +48,9 @@
         "id": "2023-05-15-40c390",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 직무대리 / 집무실 / 2023-05-07"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 직무대리 / 집무실 / 2023-05-07"
     },
     {
       "rule": "per_person_outlier",
@@ -59,9 +59,9 @@
         "id": "2023-08-8-c7af15",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 직무대리 /  / 2023-08-03"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 직무대리 /  / 2023-08-03"
     },
     {
       "rule": "per_person_outlier",
@@ -70,9 +70,9 @@
         "id": "2024-11-23-249a77",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 /  / 2024-11-16"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 /  / 2024-11-16"
     },
     {
       "rule": "per_person_outlier",
@@ -81,9 +81,9 @@
         "id": "2024-11-33-2f081b",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 /  / 2024-11-23"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 /  / 2024-11-23"
     },
     {
       "rule": "per_person_outlier",
@@ -92,9 +92,9 @@
         "id": "2024-12-39-5f4c6f",
         "metric": "per_person",
         "value": 40000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 40,000원이 P99(40,000원) 초과 — 서무주임 / 카페노란코끼리 / 2024-12-26"
+      "message_ko": "1인당 단가 40,000원이 P99(38,162원) 초과 — 서무주임 / 카페노란코끼리 / 2024-12-26"
     },
     {
       "rule": "per_person_outlier",
@@ -103,9 +103,9 @@
         "id": "2024-12-40-e6159a",
         "metric": "per_person",
         "value": 40000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 40,000원이 P99(40,000원) 초과 — 서무주임 / 알리고 / 2024-12-26"
+      "message_ko": "1인당 단가 40,000원이 P99(38,162원) 초과 — 서무주임 / 알리고 / 2024-12-26"
     },
     {
       "rule": "per_person_outlier",
@@ -114,9 +114,20 @@
         "id": "2024-12-41-28cb09",
         "metric": "per_person",
         "value": 40000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 40,000원이 P99(40,000원) 초과 — 사무국장 / 청마루 한우 / 2024-12-26"
+      "message_ko": "1인당 단가 40,000원이 P99(38,162원) 초과 — 사무국장 / 청마루 한우 / 2024-12-26"
+    },
+    {
+      "rule": "per_person_outlier",
+      "severity": "warn",
+      "evidence": {
+        "id": "2025-01-44-2ce25a",
+        "metric": "per_person",
+        "value": 38375,
+        "threshold": 38162.49999999985
+      },
+      "message_ko": "1인당 단가 38,375원이 P99(38,162원) 초과 — 행정기획정책지원관 / 남도보쌈파전 / 2025-01-23"
     },
     {
       "rule": "per_person_outlier",
@@ -125,9 +136,9 @@
         "id": "2025-07-13-eb6503",
         "metric": "per_person",
         "value": 41750,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 41,750원이 P99(40,000원) 초과 — 전문위원 / 상상상회 / 2025-07-07"
+      "message_ko": "1인당 단가 41,750원이 P99(38,162원) 초과 — 전문위원 / 상상상회 / 2025-07-07"
     },
     {
       "rule": "per_person_outlier",
@@ -136,9 +147,9 @@
         "id": "2025-08-10-44526f",
         "metric": "per_person",
         "value": 44166.666666666664,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 44,166.667원이 P99(40,000원) 초과 — 의회홍보팀장 / 야끼니꾸 청량 / 2025-08-07"
+      "message_ko": "1인당 단가 44,166.667원이 P99(38,162원) 초과 — 의회홍보팀장 / 야끼니꾸 청량 / 2025-08-07"
     },
     {
       "rule": "per_person_outlier",
@@ -147,9 +158,9 @@
         "id": "2025-09-29-5f6d4c",
         "metric": "per_person",
         "value": 47383.333333333336,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 47,383.333원이 P99(40,000원) 초과 — 행정정책지원관 / 무명스키야키 / 2025-09-19"
+      "message_ko": "1인당 단가 47,383.333원이 P99(38,162원) 초과 — 행정정책지원관 / 무명스키야키 / 2025-09-19"
     },
     {
       "rule": "per_person_outlier",
@@ -158,9 +169,9 @@
         "id": "2025-09-30-2c13db",
         "metric": "per_person",
         "value": 41666.666666666664,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 41,666.667원이 P99(40,000원) 초과 — 의회홍보팀장 / 갈비명가이상 답십리점 / 2025-09-23"
+      "message_ko": "1인당 단가 41,666.667원이 P99(38,162원) 초과 — 의회홍보팀장 / 갈비명가이상 답십리점 / 2025-09-23"
     },
     {
       "rule": "per_person_outlier",
@@ -169,9 +180,9 @@
         "id": "2025-10-5-fa7366",
         "metric": "per_person",
         "value": 44500,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 44,500원이 P99(40,000원) 초과 — 의회홍보팀장 / 갈비명가이상 답십리점 / 2025-10-02"
+      "message_ko": "1인당 단가 44,500원이 P99(38,162원) 초과 — 의회홍보팀장 / 갈비명가이상 답십리점 / 2025-10-02"
     },
     {
       "rule": "per_person_outlier",
@@ -180,64 +191,9 @@
         "id": "2025-10-8-06407a",
         "metric": "per_person",
         "value": 50000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 / 경조사비 / 2025-10-11"
-    },
-    {
-      "rule": "per_person_outlier",
-      "severity": "warn",
-      "evidence": {
-        "id": "2025-11-23-4aa7ac",
-        "metric": "per_person",
-        "value": 50000,
-        "threshold": 40000
-      },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 /  / 2025-11-16"
-    },
-    {
-      "rule": "per_person_outlier",
-      "severity": "warn",
-      "evidence": {
-        "id": "2025-11-33-0baffa",
-        "metric": "per_person",
-        "value": 50000,
-        "threshold": 40000
-      },
-      "message_ko": "1인당 단가 50,000원이 P99(40,000원) 초과 — 사무국장 /  / 2025-11-23"
-    },
-    {
-      "rule": "per_person_outlier",
-      "severity": "warn",
-      "evidence": {
-        "id": "2025-12-39-bec69b",
-        "metric": "per_person",
-        "value": 40000,
-        "threshold": 40000
-      },
-      "message_ko": "1인당 단가 40,000원이 P99(40,000원) 초과 — 서무주임 / 카페노란코끼리 / 2025-12-26"
-    },
-    {
-      "rule": "per_person_outlier",
-      "severity": "warn",
-      "evidence": {
-        "id": "2025-12-40-8bcacf",
-        "metric": "per_person",
-        "value": 40000,
-        "threshold": 40000
-      },
-      "message_ko": "1인당 단가 40,000원이 P99(40,000원) 초과 — 서무주임 / 알리고 / 2025-12-26"
-    },
-    {
-      "rule": "per_person_outlier",
-      "severity": "warn",
-      "evidence": {
-        "id": "2025-12-41-fa4cb8",
-        "metric": "per_person",
-        "value": 40000,
-        "threshold": 40000
-      },
-      "message_ko": "1인당 단가 40,000원이 P99(40,000원) 초과 — 사무국장 / 청마루 한우 / 2025-12-26"
+      "message_ko": "1인당 단가 50,000원이 P99(38,162원) 초과 — 사무국장 / 경조사비 / 2025-10-11"
     },
     {
       "rule": "per_person_outlier",
@@ -246,9 +202,9 @@
         "id": "2026-02-3-0ab3c7",
         "metric": "per_person",
         "value": 48800,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 48,800원이 P99(40,000원) 초과 — 의회홍보팀장 / 김낙천 참치 / 2026-02-02"
+      "message_ko": "1인당 단가 48,800원이 P99(38,162원) 초과 — 의회홍보팀장 / 김낙천 참치 / 2026-02-02"
     },
     {
       "rule": "per_person_outlier",
@@ -257,9 +213,9 @@
         "id": "2026-02-7-c818aa",
         "metric": "per_person",
         "value": 41000,
-        "threshold": 40000
+        "threshold": 38162.49999999985
       },
-      "message_ko": "1인당 단가 41,000원이 P99(40,000원) 초과 — 의회홍보팀장 / 샤로스톤(이문동점) / 2026-02-03"
+      "message_ko": "1인당 단가 41,000원이 P99(38,162원) 초과 — 의회홍보팀장 / 샤로스톤(이문동점) / 2026-02-03"
     },
     {
       "rule": "venue_total_outlier",
@@ -267,10 +223,10 @@
       "evidence": {
         "venue_norm": "청마루한우",
         "metric": "venue_total_amount",
-        "value": 28637000,
-        "threshold": 2828599.9999999995
+        "value": 28894300,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "청마루한우 누적 사용액 28,637,000원이 P95(2,828,600원) 초과 (179건)"
+      "message_ko": "청마루한우 누적 사용액 28,894,300원이 P95(2,492,400원) 초과 (179건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -278,10 +234,10 @@
       "evidence": {
         "venue_norm": "최강낙자",
         "metric": "venue_total_amount",
-        "value": 14378000,
-        "threshold": 2828599.9999999995
+        "value": 13470000,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "최강낙지 누적 사용액 14,378,000원이 P95(2,828,600원) 초과 (110건)"
+      "message_ko": "최강낙지 누적 사용액 13,470,000원이 P95(2,492,400원) 초과 (102건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -289,21 +245,10 @@
       "evidence": {
         "venue_norm": "경성농장",
         "metric": "venue_total_amount",
-        "value": 7754600,
-        "threshold": 2828599.9999999995
+        "value": 7522500,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "경성농장 누적 사용액 7,754,600원이 P95(2,828,600원) 초과 (64건)"
-    },
-    {
-      "rule": "venue_total_outlier",
-      "severity": "high",
-      "evidence": {
-        "venue_norm": "참숯갈비화로촌",
-        "metric": "venue_total_amount",
-        "value": 7502000,
-        "threshold": 2828599.9999999995
-      },
-      "message_ko": "참숯갈비 화로촌 누적 사용액 7,502,000원이 P95(2,828,600원) 초과 (61건)"
+      "message_ko": "경성농장 누적 사용액 7,522,500원이 P95(2,492,400원) 초과 (62건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -312,9 +257,20 @@
         "venue_norm": "마루샤브용두직영점",
         "metric": "venue_total_amount",
         "value": 6915800,
-        "threshold": 2828599.9999999995
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "마루샤브 용두직영점 누적 사용액 6,915,800원이 P95(2,828,600원) 초과 (5건)"
+      "message_ko": "마루샤브 용두직영점 누적 사용액 6,915,800원이 P95(2,492,400원) 초과 (5건)"
+    },
+    {
+      "rule": "venue_total_outlier",
+      "severity": "high",
+      "evidence": {
+        "venue_norm": "참숯갈비화로촌",
+        "metric": "venue_total_amount",
+        "value": 6875000,
+        "threshold": 2492399.9999999995
+      },
+      "message_ko": "참숯갈비 화로촌 누적 사용액 6,875,000원이 P95(2,492,400원) 초과 (57건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -322,10 +278,10 @@
       "evidence": {
         "venue_norm": "옥돌",
         "metric": "venue_total_amount",
-        "value": 5900000,
-        "threshold": 2828599.9999999995
+        "value": 5095000,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "옥돌 누적 사용액 5,900,000원이 P95(2,828,600원) 초과 (58건)"
+      "message_ko": "옥돌 누적 사용액 5,095,000원이 P95(2,492,400원) 초과 (49건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -334,20 +290,9 @@
         "venue_norm": "할머니홍어집",
         "metric": "venue_total_amount",
         "value": 4395000,
-        "threshold": 2828599.9999999995
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "할머니홍어집 누적 사용액 4,395,000원이 P95(2,828,600원) 초과 (31건)"
-    },
-    {
-      "rule": "venue_total_outlier",
-      "severity": "high",
-      "evidence": {
-        "venue_norm": "나주곰탕나주전",
-        "metric": "venue_total_amount",
-        "value": 4394000,
-        "threshold": 2828599.9999999995
-      },
-      "message_ko": "나주곰탕 나주전 누적 사용액 4,394,000원이 P95(2,828,600원) 초과 (53건)"
+      "message_ko": "할머니홍어집 누적 사용액 4,395,000원이 P95(2,492,400원) 초과 (31건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -355,32 +300,32 @@
       "evidence": {
         "venue_norm": "우리식당",
         "metric": "venue_total_amount",
-        "value": 4294000,
-        "threshold": 2828599.9999999995
+        "value": 4152000,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "우리식당 누적 사용액 4,294,000원이 P95(2,828,600원) 초과 (40건)"
+      "message_ko": "우리식당 누적 사용액 4,152,000원이 P95(2,492,400원) 초과 (39건)"
     },
     {
       "rule": "venue_total_outlier",
-      "severity": "warn",
+      "severity": "high",
+      "evidence": {
+        "venue_norm": "나주곰탕나주전",
+        "metric": "venue_total_amount",
+        "value": 4016000,
+        "threshold": 2492399.9999999995
+      },
+      "message_ko": "나주곰탕 나주전 누적 사용액 4,016,000원이 P95(2,492,400원) 초과 (49건)"
+    },
+    {
+      "rule": "venue_total_outlier",
+      "severity": "high",
       "evidence": {
         "venue_norm": "조영환의대양한방숯불갈비",
         "metric": "venue_total_amount",
         "value": 3969000,
-        "threshold": 2828599.9999999995
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "조영환의대양한방숯불 누적 사용액 3,969,000원이 P95(2,828,600원) 초과 (21건)"
-    },
-    {
-      "rule": "venue_total_outlier",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "우정김밥분식",
-        "metric": "venue_total_amount",
-        "value": 3813500,
-        "threshold": 2828599.9999999995
-      },
-      "message_ko": "우정김밥분식 누적 사용액 3,813,500원이 P95(2,828,600원) 초과 (42건)"
+      "message_ko": "조영환의대양한방숯불 누적 사용액 3,969,000원이 P95(2,492,400원) 초과 (21건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -388,21 +333,21 @@
       "evidence": {
         "venue_norm": "중국성",
         "metric": "venue_total_amount",
-        "value": 3788500,
-        "threshold": 2828599.9999999995
+        "value": 3624500,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "중국성 누적 사용액 3,788,500원이 P95(2,828,600원) 초과 (32건)"
+      "message_ko": "중국성 누적 사용액 3,624,500원이 P95(2,492,400원) 초과 (30건)"
     },
     {
       "rule": "venue_total_outlier",
       "severity": "warn",
       "evidence": {
-        "venue_norm": "장어시대",
+        "venue_norm": "우정김밥분식",
         "metric": "venue_total_amount",
-        "value": 3484000,
-        "threshold": 2828599.9999999995
+        "value": 3490500,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "장어시대 누적 사용액 3,484,000원이 P95(2,828,600원) 초과 (15건)"
+      "message_ko": "우정김밥분식 누적 사용액 3,490,500원이 P95(2,492,400원) 초과 (39건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -410,21 +355,43 @@
       "evidence": {
         "venue_norm": "친친",
         "metric": "venue_total_amount",
-        "value": 3455000,
-        "threshold": 2828599.9999999995
+        "value": 3240000,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "친친 누적 사용액 3,455,000원이 P95(2,828,600원) 초과 (41건)"
+      "message_ko": "친친 누적 사용액 3,240,000원이 P95(2,492,400원) 초과 (39건)"
     },
     {
       "rule": "venue_total_outlier",
       "severity": "warn",
       "evidence": {
-        "venue_norm": "알리고",
+        "venue_norm": "장어시대",
         "metric": "venue_total_amount",
-        "value": 3276500,
-        "threshold": 2828599.9999999995
+        "value": 3124000,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "알리고 누적 사용액 3,276,500원이 P95(2,828,600원) 초과 (14건)"
+      "message_ko": "장어시대 누적 사용액 3,124,000원이 P95(2,492,400원) 초과 (13건)"
+    },
+    {
+      "rule": "venue_total_outlier",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "고기여행",
+        "metric": "venue_total_amount",
+        "value": 2815000,
+        "threshold": 2492399.9999999995
+      },
+      "message_ko": "고기여행 누적 사용액 2,815,000원이 P95(2,492,400원) 초과 (16건)"
+    },
+    {
+      "rule": "venue_total_outlier",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "왕순대",
+        "metric": "venue_total_amount",
+        "value": 2604081,
+        "threshold": 2492399.9999999995
+      },
+      "message_ko": "왕순대 누적 사용액 2,604,081원이 P95(2,492,400원) 초과 (42건)"
     },
     {
       "rule": "venue_total_outlier",
@@ -432,32 +399,21 @@
       "evidence": {
         "venue_norm": "카페노란코끼리",
         "metric": "venue_total_amount",
-        "value": 2933732.7,
-        "threshold": 2828599.9999999995
+        "value": 2532732.7,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "카페노란코끼리 누적 사용액 2,933,732.7원이 P95(2,828,600원) 초과 (42건)"
+      "message_ko": "카페노란코끼리 누적 사용액 2,532,732.7원이 P95(2,492,400원) 초과 (38건)"
     },
     {
       "rule": "venue_total_outlier",
       "severity": "warn",
       "evidence": {
-        "venue_norm": "청마루",
+        "venue_norm": "용두동동태탕,동태찜",
         "metric": "venue_total_amount",
-        "value": 2893800,
-        "threshold": 2828599.9999999995
+        "value": 2494000,
+        "threshold": 2492399.9999999995
       },
-      "message_ko": "청마루 누적 사용액 2,893,800원이 P95(2,828,600원) 초과 (14건)"
-    },
-    {
-      "rule": "venue_total_outlier",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "산천가든",
-        "metric": "venue_total_amount",
-        "value": 2831000,
-        "threshold": 2828599.9999999995
-      },
-      "message_ko": "산천가든 누적 사용액 2,831,000원이 P95(2,828,600원) 초과 (28건)"
+      "message_ko": "용두동동태탕, 동태찜 누적 사용액 2,494,000원이 P95(2,492,400원) 초과 (28건)"
     },
     {
       "rule": "venue_burst",
@@ -614,6 +570,42 @@
         "threshold": 6
       },
       "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2023-08-09",
+        "metric": "rolling_count",
+        "value": 6,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2023-08-14",
+        "metric": "rolling_count",
+        "value": 6,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2023-09-05",
+        "metric": "rolling_count",
+        "value": 6,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -788,12 +780,24 @@
       "severity": "high",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2023-12-28",
+        "window": "30d ending 2023-12-26",
         "metric": "rolling_count",
-        "value": 13,
+        "value": 14,
         "threshold": 6
       },
-      "message_ko": "청마루한우 최근 30일 내 13회 사용 (P95 6.0 초과)"
+      "message_ko": "청마루한우 최근 30일 내 14회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "high",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2023-12-28",
+        "metric": "rolling_count",
+        "value": 14,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 14회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -801,6 +805,18 @@
       "evidence": {
         "venue_norm": "청마루한우",
         "window": "30d ending 2024-01-02",
+        "metric": "rolling_count",
+        "value": 11,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 11회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "high",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-01-05",
         "metric": "rolling_count",
         "value": 10,
         "threshold": 6
@@ -812,24 +828,12 @@
       "severity": "high",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2024-01-05",
-        "metric": "rolling_count",
-        "value": 9,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 9회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "high",
-      "evidence": {
-        "venue_norm": "청마루한우",
         "window": "30d ending 2024-01-10",
         "metric": "rolling_count",
-        "value": 9,
+        "value": 10,
         "threshold": 6
       },
-      "message_ko": "청마루한우 최근 30일 내 9회 사용 (P95 6.0 초과)"
+      "message_ko": "청마루한우 최근 30일 내 10회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -838,22 +842,22 @@
         "venue_norm": "청마루한우",
         "window": "30d ending 2024-01-11",
         "metric": "rolling_count",
-        "value": 9,
+        "value": 10,
         "threshold": 6
       },
-      "message_ko": "청마루한우 최근 30일 내 9회 사용 (P95 6.0 초과)"
+      "message_ko": "청마루한우 최근 30일 내 10회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
-      "severity": "warn",
+      "severity": "high",
       "evidence": {
         "venue_norm": "청마루한우",
         "window": "30d ending 2024-01-17",
         "metric": "rolling_count",
-        "value": 8,
+        "value": 9,
         "threshold": 6
       },
-      "message_ko": "청마루한우 최근 30일 내 8회 사용 (P95 6.0 초과)"
+      "message_ko": "청마루한우 최근 30일 내 9회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -872,7 +876,7 @@
       "severity": "warn",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2024-03-29",
+        "window": "30d ending 2024-03-18",
         "metric": "rolling_count",
         "value": 6,
         "threshold": 6
@@ -884,12 +888,36 @@
       "severity": "warn",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2024-04-02",
+        "window": "30d ending 2024-03-25",
+        "metric": "rolling_count",
+        "value": 6,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-03-29",
         "metric": "rolling_count",
         "value": 7,
         "threshold": 6
       },
       "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-04-02",
+        "metric": "rolling_count",
+        "value": 8,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 8회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -1040,12 +1068,24 @@
       "severity": "warn",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2024-07-10",
+        "window": "30d ending 2024-07-08",
         "metric": "rolling_count",
         "value": 6,
         "threshold": 6
       },
       "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-07-10",
+        "metric": "rolling_count",
+        "value": 7,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -1054,10 +1094,10 @@
         "venue_norm": "청마루한우",
         "window": "30d ending 2024-07-12",
         "metric": "rolling_count",
-        "value": 6,
+        "value": 7,
         "threshold": 6
       },
-      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
+      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -1065,18 +1105,6 @@
       "evidence": {
         "venue_norm": "청마루한우",
         "window": "30d ending 2024-07-15",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2024-07-16",
         "metric": "rolling_count",
         "value": 7,
         "threshold": 6
@@ -1100,7 +1128,7 @@
       "severity": "high",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2024-07-19",
+        "window": "30d ending 2024-07-16",
         "metric": "rolling_count",
         "value": 9,
         "threshold": 6
@@ -1109,15 +1137,27 @@
     },
     {
       "rule": "venue_burst",
-      "severity": "warn",
+      "severity": "high",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-07-19",
+        "metric": "rolling_count",
+        "value": 10,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 10회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "high",
       "evidence": {
         "venue_norm": "청마루한우",
         "window": "30d ending 2024-07-29",
         "metric": "rolling_count",
-        "value": 8,
+        "value": 9,
         "threshold": 6
       },
-      "message_ko": "청마루한우 최근 30일 내 8회 사용 (P95 6.0 초과)"
+      "message_ko": "청마루한우 최근 30일 내 9회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -1148,7 +1188,31 @@
       "severity": "warn",
       "evidence": {
         "venue_norm": "청마루한우",
+        "window": "30d ending 2024-09-03",
+        "metric": "rolling_count",
+        "value": 7,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
         "window": "30d ending 2024-09-19",
+        "metric": "rolling_count",
+        "value": 7,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "warn",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-09-24",
         "metric": "rolling_count",
         "value": 6,
         "threshold": 6
@@ -1244,7 +1308,7 @@
       "severity": "high",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2024-12-26",
+        "window": "30d ending 2024-12-20",
         "metric": "rolling_count",
         "value": 10,
         "threshold": 6
@@ -1253,82 +1317,34 @@
     },
     {
       "rule": "venue_burst",
+      "severity": "high",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-12-26",
+        "metric": "rolling_count",
+        "value": 11,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 11회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
+      "severity": "high",
+      "evidence": {
+        "venue_norm": "청마루한우",
+        "window": "30d ending 2024-12-27",
+        "metric": "rolling_count",
+        "value": 12,
+        "threshold": 6
+      },
+      "message_ko": "청마루한우 최근 30일 내 12회 사용 (P95 6.0 초과)"
+    },
+    {
+      "rule": "venue_burst",
       "severity": "warn",
       "evidence": {
         "venue_norm": "청마루한우",
         "window": "30d ending 2025-01-06",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2025-11-07",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2025-12-04",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2025-12-06",
-        "metric": "rolling_count",
-        "value": 7,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2025-12-17",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2025-12-18",
-        "metric": "rolling_count",
-        "value": 7,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2025-12-18",
         "metric": "rolling_count",
         "value": 8,
         "threshold": 6
@@ -1340,48 +1356,12 @@
       "severity": "high",
       "evidence": {
         "venue_norm": "청마루한우",
-        "window": "30d ending 2025-12-19",
+        "window": "30d ending 2025-01-15",
         "metric": "rolling_count",
         "value": 9,
         "threshold": 6
       },
       "message_ko": "청마루한우 최근 30일 내 9회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "high",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2025-12-26",
-        "metric": "rolling_count",
-        "value": 10,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 10회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2026-01-05",
-        "metric": "rolling_count",
-        "value": 7,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "청마루한우",
-        "window": "30d ending 2026-01-12",
-        "metric": "rolling_count",
-        "value": 7,
-        "threshold": 6
-      },
-      "message_ko": "청마루한우 최근 30일 내 7회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "venue_burst",
@@ -1555,54 +1535,6 @@
       "rule": "venue_burst",
       "severity": "warn",
       "evidence": {
-        "venue_norm": "최강낙자",
-        "window": "30d ending 2025-11-06",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "최강낙자 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "최강낙자",
-        "window": "30d ending 2025-11-11",
-        "metric": "rolling_count",
-        "value": 7,
-        "threshold": 6
-      },
-      "message_ko": "최강낙자 최근 30일 내 7회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "최강낙자",
-        "window": "30d ending 2025-12-05",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "최강낙자 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "최강낙자",
-        "window": "30d ending 2025-12-11",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "최강낙자 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
         "venue_norm": "동대문구청구내매점",
         "window": "30d ending 2022-08-10",
         "metric": "rolling_count",
@@ -1706,54 +1638,6 @@
         "threshold": 6
       },
       "message_ko": "옥돌 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "옥돌",
-        "window": "30d ending 2025-12-04",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "옥돌 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "옥돌",
-        "window": "30d ending 2025-12-05",
-        "metric": "rolling_count",
-        "value": 7,
-        "threshold": 6
-      },
-      "message_ko": "옥돌 최근 30일 내 7회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "옥돌",
-        "window": "30d ending 2025-12-16",
-        "metric": "rolling_count",
-        "value": 6,
-        "threshold": 6
-      },
-      "message_ko": "옥돌 최근 30일 내 6회 사용 (P95 6.0 초과)"
-    },
-    {
-      "rule": "venue_burst",
-      "severity": "warn",
-      "evidence": {
-        "venue_norm": "옥돌",
-        "window": "30d ending 2025-12-16",
-        "metric": "rolling_count",
-        "value": 7,
-        "threshold": 6
-      },
-      "message_ko": "옥돌 최근 30일 내 7회 사용 (P95 6.0 초과)"
     },
     {
       "rule": "same_day_multi",
